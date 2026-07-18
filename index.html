@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Access // Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grid-overlay"></div>
+
+  <main class="terminal">
+    <div class="terminal__bar">
+      <span class="dot dot--red"></span>
+      <span class="dot dot--amber"></span>
+      <span class="dot dot--green"></span>
+      <span class="terminal__title">secure-access — login</span>
+    </div>
+
+    <div class="terminal__body">
+      <p class="prompt">&gt; initializing session<span class="cursor">_</span></p>
+
+      <h1>ACCESS PORTAL</h1>
+      <p class="subtitle">Authenticate to continue</p>
+
+      <form class="login-form" action="#" method="POST">
+        <label for="username">USERNAME</label>
+        <input type="text" id="username" name="username" placeholder="e.g. admin" autocomplete="off" required>
+
+        <label for="password">PASSWORD</label>
+        <input type="password" id="password" name="password" placeholder="••••••••" required>
+
+        <button type="submit">LOG IN</button>
+
+        <div class="divider"><span>or</span></div>
+
+        <a class="otp-link" href="#">Login with OTP instead →</a>
+      </form>
+
+      <p class="footer-note">Session activity is monitored for security.</p>
+    </div>
+  </main>
+
+</body>
+</html>
